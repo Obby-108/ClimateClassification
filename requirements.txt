@@ -1,0 +1,31 @@
+# Python 3.11
+# PyTorch is pulled from the CUDA 12.4 wheel index. Change cu124 to match your GPU
+# (e.g. cu128 for NVIDIA 50-series). On macOS or CPU-only machines, delete this line.
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Deep learning (CNN, Swin Transformer)
+torch
+torchvision
+torchaudio
+
+# TFRecord data loading (TensorFlow 2.16 requires NumPy 1.x)
+tensorflow==2.16.1
+keras==3.3.3
+numpy<2.0
+
+# Classical models, data handling, plots
+scikit-learn
+pandas
+h5py
+matplotlib
+seaborn
+tqdm
+
+# Notebooks
+jupyter
+ipywidgets
+
+# Dataset generation only (Google Earth Engine)
+earthengine-api
+oauthlib>=3.0.0
+urllib3<2.0
